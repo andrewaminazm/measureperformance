@@ -1,0 +1,21 @@
+# Core web performance testing dependencies
+requests>=2.31.0
+selenium>=4.15.0
+
+# Data analysis and visualization
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# GUI framework (usually comes with Python)
+# tkinter - included with Python standard library
+
+# Optional: for enhanced web testing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Advanced performance testing features
+psutil>=5.9.0
+
+# For development and testing
+pytest>=7.4.0
+flake8>=6.0.0
